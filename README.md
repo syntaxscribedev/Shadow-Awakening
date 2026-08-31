@@ -1,20 +1,3 @@
-## 🎬 Content Creation & YouTuber Guidelines
-
-Feel free to feature **Shadow Awakening** in your videos, Shorts, or live streams! 
-
-If you showcase this mod, please copy and paste the following block into your video description or pinned comment:
-
-***
-
-**Mod Name:** Shadow Awakening  
-**Creator:** SyntaxScribe  
-**Official Download:** https://modrinth.com/mod/shadow-awakening  
-
-***
-
-> ⚠️ **Note:** Re-uploading the `.jar` file to third-party sites or custom link-shorteners (AdFly, etc.) is strictly prohibited under the project's All Rights Reserved license. Please link directly to the official Modrinth page.
-
-
 # Shadow Awakening
 
 The mod adds Abilities of Shadow from the anime Eminence In Shadow
